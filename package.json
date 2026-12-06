@@ -13,10 +13,10 @@
     "wa-bot",
     "whatsapp-bot"
   ],
-  "homepage": "https://github.com/SakyXzy-offc/Baileys",
+  "homepage": "https://github.com/SakyXzy-offc/Bail",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SakyXzy-offc/Baileys.git"
+    "url": "git+https://github.com/SakyXzy-offc/Bail.git"
   },
   "license": "MIT",
   "author": "SakyKyzenn",
