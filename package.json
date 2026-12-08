@@ -1,5 +1,5 @@
 {
-  "name": "@sakykyzenn/baileys",
+  "name": "@whiskeysockets/baileys",
   "type": "module",
   "version": "2.2.0",
   "description": "SakyKyzenn fork of Baileys: WhatsApp Web WebSocket library with extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
